@@ -1,4 +1,4 @@
-# EnterpriseDoc AI – HCLTech Hackathon Project
+# EnterpriseDoc AI 
 
 A production-ready, fully functional **Enterprise Documentation Q&A Assistant** built using Retrieval-Augmented Generation (RAG).
 
